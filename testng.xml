@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite" parallel="tests"> //we can user thread count in suite level to allocate multiple memory spaces
+
+<listeners>
+<listener class-name = "DataProvider.MyListeners" />
+</listeners>
+
+
+  <test thread-count="5" name="EdgeTest">
+  <parameter name ="Browser" value ="Edge"/>
+    <classes>
+      <class name="DataProvider.Demo1"/>
+    </classes>
+  </test> <!-- Test -->
+  
+  <test thread-count="5" name="ChromeTest">
+  <parameter name ="Browser" value ="chrome"/>
+    <classes>
+      <class name="DataProvider.Demo1"/>
+    </classes>
+  </test> <!-- Test -->
+  
+  
+</suite> <!-- Suite -->
